@@ -7,3 +7,11 @@ Versão beta em teste do mod para Wonder Boy: The Dragon's Trap (Steam).
 - Arte de título própria
 - Instalador com backup e restaurador do original
 ⚠️ BETA: em teste, pode ter bugs. Faça backup antes de instalar. Requer o jogo original na Steam.
+
+## Como baixar e extrair
+- Baixe os DOIS arquivos da release: WonderBoy-Turma-Misto-v3.zip.001 e WonderBoy-Turma-Misto-v3.zip.002 (precisa dos dois, um só não abre)
+- Coloque os dois na mesma pasta
+- Clique com o botão direito no arquivo .001 e escolha Extrair aqui (WinRAR ou 7-Zip). Ele junta as duas partes sozinho e extrai tudo. Não tente abrir o .002 separado.
+- Se o Windows não mostrar a opção de extrair, instale o 7-Zip gratuito (7-zip.org) e repita.
+- Depois de extrair, siga o instalador que vem dentro da pasta (ele faz backup antes de instalar e tem restaurador pra voltar ao original).
+- Requer o jogo original Wonder Boy: The Dragon's Trap na Steam.
